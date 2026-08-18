@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signup Form Validator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="card">
+      <h1>Signup</h1>
+      <p class="sub">Press F12 and click console to see Part A output.</p>
+      <form id="signupForm" novalidate>
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter full name" />
+
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Username" />
+        <small>5–15 characters, no spaces. Auto-lowercased.</small>
+
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" placeholder="03XXXXXXXXX" />
+
+        <label for="bio">Bio</label>
+        <textarea id="bio" placeholder="Tell us about yourself (min 50 chars, 10 words)"></textarea>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" />
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" />
+
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
